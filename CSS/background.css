@@ -1,0 +1,11 @@
+section {
+    width: 55%;
+    height: 300px;
+    margin: 0 auto;
+    background-image: url("https://image.newyork.com.au/wp-content/uploads/2013/02/Central-Park.jpg.webp");
+}
+
+h1 {
+    font-size: 100px;
+    color: red;
+}

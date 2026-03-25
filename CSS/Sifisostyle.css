@@ -1,0 +1,25 @@
+h1 {
+    text-align: center;
+    color: maroon;
+    text-decoration: underline;
+}
+
+h2 {
+    color: maroon;
+}
+
+img {
+    width: 25%;
+    display: block;
+    margin: auto;
+}
+
+div {
+    margin: auto;
+    width: 15%;
+}
+
+body {
+    background-color: rgb(255, 255, 255);
+    border: 5px solid maroon;
+}

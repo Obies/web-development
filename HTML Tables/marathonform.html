@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marathon Registration</title>
+    <link rel="stylesheet" href="formstyle.css">
+</head>
+
+<body>
+    <form action="/Registration">
+        <h1>Race Registration!</h1>
+        <br>
+
+        <label for="name">First Name</label>
+        <input type="text" id="name" name="name" required>
+        <label for="surname">Last Name</label>
+        <input type="text" id="surname" name="surname" required>
+        <br>
+
+        <h2>Select a Race:</h2>
+        <input type="radio" name="race" id="funrun" value="funrun" required>
+        <label for="fun">Fun Run 5k</label>
+        <br>
+
+        <input type="radio" name="race" id="halfrun" value="halfrun" required>
+        <label for="halfrun">Half Marathon</label>
+        <br>
+
+        <input type="radio" name="race" id="fullrun" value="fullrun" required>
+        <label for="fullrun">Full Marathon</label>
+        <br>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="e-mail" required>
+        <label for="password">Password</label>
+        <input type="password" id="password" name="passwd" required>
+        <br>
+
+        <label for="selection">Select Your Age Group</label>
+        <select name="selection" id="selection">
+            <option value="u18">below 18</option>
+            <option value="mid20s">18-29</option>
+            <option value="above30">30+</option>
+        </select>
+        <br>
+
+        <h2>Now you register</h2>
+        <button>Register</button>
+    </form>
+</body>
+
+</html>

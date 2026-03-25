@@ -1,0 +1,80 @@
+/* * {
+    background-color: rgb(20, 192, 72);
+} */
+
+body {
+    color: rgb(167, 57, 117);
+}
+
+button {
+    font-size: 20px;
+    background-color: blue;
+}
+
+h1,
+h2 {
+    color: rgb(211, 211, 108);
+}
+
+#signup {
+    background-color: darkgoldenrod;
+}
+
+a {
+    color: red;
+}
+
+h2+button {
+    color: darkolivegreen;
+}
+
+form>h2 {
+    color: lawngreen;
+}
+
+input[type="password"] {
+    color: firebrick;
+    font-size: 15px;
+}
+
+input::placeholder {
+    color: blue;
+}
+
+button:hover {
+    background-color: orangered;
+
+}
+
+.post button:active {
+    background-color: aquamarine;
+}
+
+.form:nth-of-type(2) {
+    background-color: blueviolet;
+}
+
+/*hightlights every first letter*/
+a::first-letter {
+    font-weight: 60px;
+}
+
+p::first-line {
+    color: chartreuse;
+}
+
+p::selection {
+    background-color: olive;
+}
+
+h3::before {
+    content: "🔗";
+}
+
+button:hover {
+    background-color: darkorchid;
+}
+
+form {
+    color: rgb(129, 41, 10);
+}

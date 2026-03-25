@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fastest Cars Table</title>
+</head>
+
+<body>
+    <h1>Fastest Cars</h1>
+    <!--The following uses HTML Forms and Tables-->
+    <table>
+        <thead>
+            <tr>
+                <th></th>
+                <th>Model</th>
+                <th>Propulsion Type</th>
+                <th>Acc Time
+                </th>
+
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <th>Manufacturer</th>
+                <td>SSC Tuatara</td>
+                <td>Electric </td>
+                <td>1.96
+                </td>
+            </tr>
+
+            <tr>
+                <th>Manufacturer2</th>
+                <td>Rimac</td>
+                <td>Electric</td>
+                <td>2.10</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <!--This is the correct code for creating a table header with two sub sections
+    this was done using colspan for the <th> tag in the specific row-->
+    <h2>V2 of the table</h2>
+    <table>
+        <thead>
+            <tr>
+                <th rowspan="2">Car Model</th>
+                <th rowspan="2">Propulsion</th>
+                <th rowspan="2">Time
+                </th>
+                <th colspan="2">random information</th>
+            </tr>
+            <tr>
+                <th>Random</th>
+                <th>Random2</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>SSC Tuatara</td>
+                <td>Electric </td>
+                <td>1.96
+                </td>
+                <td>Birds fly</td>
+                <td>Code genius</td>
+            </tr>
+
+            <tr>
+                <td>Rimac</td>
+                <td>Electric</td>
+                <td>2.10</td>
+            </tr>
+        </tbody>
+    </table>
+</body>
+
+</html>

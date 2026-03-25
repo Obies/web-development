@@ -1,0 +1,25 @@
+button {
+    border: 4px solid maroon;
+    color: orchid;
+    background: none;
+    padding: 1em 2em;
+    font-size: 1em;
+    transition: 0.15s;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    background-color: forestgreen;
+}
+
+button:hover {
+    border-color: darkmagenta;
+    color: gold;
+    box-shadow: 0 0.5em 0.5em -0.4em khaki;
+    transform: translateY(-0.35em);
+    cursor: pointer;
+}

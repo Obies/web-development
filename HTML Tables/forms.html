@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forms</title>
+    <link rel="stylesheet" href="formstyle.css">
+</head>
+
+<body>
+    <h1>Form is a container</h1>
+    <form action="/bugattis">
+
+        <!--The placeholder disappears when the input is entered
+    The label and input are associated-->
+        <label for="username">Enter a username</label>
+        <input type="text" placeholder="username" id="username" name="username">
+        <br>
+
+        <label for="password">Enter a Password</label>
+        <input type="password" placeholder="password" id="password" name="password">
+        <br>
+
+        <label for="color">Enter a Color</label>
+        <input type="color" id="color" name="color">
+        <br>
+
+        <label for="time">Enter a time</label>
+        <input type="time" id="time">
+        <br>
+
+        <button id="signup">Submit</button>
+
+        <!--Search links for Google and reddit, it is not inside a Form-->
+        <button>Not inside the previous form</button>
+        <h2>Hijacking Search Results</h2>
+
+        <h3>Search Reddit</h3>
+        <form action="https://www.reddit.com/search">
+            <input type="text" name="q">
+            <button>Search Reddit</button>
+        </form>
+
+        <h3>Search Google</h3>
+        <form action="https://www.google.com/search">
+            <input type="text" name="q" placeholder="google">
+            <button>Search Google</button>
+        </form>
+
+        <h3>Search Youtube</h3>
+        <form action="https://www.youtube.com/results">
+            <input type="text" name="search_query">
+            <button>Search Youtube</button>
+        </form>
+
+        <!--A form different from the previous one
+    to select 1 radio option give them the same name-->
+        <h2>More Inputs!</h2>
+        <form action="/birds">
+            <input type="checkbox" name="agree_tos" id="agree" checked>
+            <label for="agree">I agree to everything</label>
+            <br>
+
+            <h3>Sizes:</h3>
+            <label for="xs">XS</label>
+            <input type="radio" name="speed" id="xs" value="xs">
+
+            <label for="s">S</label>
+            <input type="radio" name="speed" id="s" value="s">
+
+            <label for="m">M</label>
+            <input type="radio" name="speed" id="m" value="m">
+            <br>
+
+            <label for="car">Please select a Vehicle:</label>
+            <select name="car" id="car">
+                <option value="lambo">Lambo</option>
+                <option value="rimac">Rimac</option>
+                <option value="porsche">Porsche</option>
+            </select>
+            <br>
+
+            <label for="velocity">Top Speed</label>
+            <input type="range" id="velocity" min="150" max="350" name="top_velocity">
+            <br>
+
+            <label for="description">Describe The Car</label>
+            <textarea id="description" name="Description" rows="10" cols="30"
+                placeholder="The thrill of speed"></textarea>
+            <br>
+
+            <button>Submit</button>
+        </form>
+
+        <!--A different form from the previous one-->
+        <h2>Validate Input Demo</h2>
+        <form action="/validate">
+            <label for="first">Enter First Name</label>
+            <input type="text" id="first" name="first" required>
+            <br>
+
+            <label for="username">Username</label>
+            <input type="text" id="username" name="username" minlength="4" maxlength="9" required>
+            <br>
+
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required>
+            <button>Submit</button>
+            <br>
+
+            <a href="#">spy Time</a>
+            <p>Supercars are the owners of the road</p>
+        </form>
+    </form>
+</body>
+
+</html>
